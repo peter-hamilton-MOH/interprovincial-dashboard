@@ -651,7 +651,7 @@ app.get('/api/funding', (req, res) => {
 });
 
 // Fixed demo date; swap for the live date when the feed is connected.
-const DEMO_TODAY = '2026-10-27';
+const DEMO_TODAY = '2026-11-20';
 const WEEK_DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 

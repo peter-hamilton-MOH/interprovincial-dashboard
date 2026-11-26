@@ -144,7 +144,7 @@ function importWeeklySummaries(db) {
         ? existing.brief_id
         : Number(insertBrief.run(weekStart).lastInsertRowid);
 
-      const bullets = row.summary_bullets
+      const bullets = (row.weekly_summary ?? row.summary_bullets ?? '')
         .split(/\r?\n/)
         .map((line) => line.replace(/^\s*-\s*/, '').trim())
         .filter(Boolean);
