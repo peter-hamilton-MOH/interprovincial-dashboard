@@ -230,7 +230,7 @@ app.get('/api/news-grouped', (req, res) => {
       grouped[sec] = items;
     }
 
-    const unifiedLimit = Math.min(Number(req.query.unifiedLimit) || 1500, 1500);
+    const unifiedLimit = Math.min(Number(req.query.unifiedLimit) || 5000, 5000);
     const unifiedItems = db
       .prepare(
         `SELECT * FROM intelligence_items ${whereSql}
